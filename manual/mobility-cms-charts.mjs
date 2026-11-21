@@ -32,7 +32,8 @@ const NEW_CHARTS = [
 		custom_sveltestring: 'newRegistrationsOverview',
 		options: null,
 		title: 'Neuzulassungen nach Antriebsart',
-		heading: 'Wie viele neue Fahrzeuge fahren elektrisch?',
+		// {{vehicleType}} = Autos / Lkw / Busse, set by the chart for the selected view
+		heading: 'Wie viele neue {{vehicleType}} fahren elektrisch?',
 		source: `<p>Statistik Austria, Kfz-Statistik: ${a(STATISTIK_KFZ, 'Kfz-Neuzulassungen')} (Pkw: Fahrzeug-Neuzulassungen, Tabelle 2; Lkw und Busse: Kfz-Neuzulassungen nach Bundesland und Kraftstoffart bzw. Energiequelle)</p>`
 	},
 	{

@@ -2,8 +2,8 @@
 Marktstammdatenregister Daily Sync — parent orchestrator.
 
 Downloads the full MaStR bulk export once (solar, storage, biomass, hydro,
-gsgk), then invokes the solar, storage and generic units (biomass + hydro)
-sync subscripts sequentially.  Each subscript handles
+gsgk, wind, permits), then invokes the solar, storage, generic units
+(biomass + hydro) and wind (Goal100 + MaStR) sync subscripts sequentially.  Each subscript handles
 its own Directus sync and Slack logging.  This script owns the download and
 the final zip cleanup.
 
@@ -42,16 +42,17 @@ DOWNLOAD_RETRY_WAIT = int(os.getenv("MASTR_DOWNLOAD_RETRY_WAIT", 300))
 os.environ.setdefault("UPDATE_DAYS_BACK", "5")
 
 # The subscripts only read solar_extended, storage_extended, storage_units,
-# biomass_extended, hydro_extended and gsgk_extended.
+# biomass_extended, hydro_extended, gsgk_extended, wind_extended and permit.
 # Skipping the EEG files (AnlagenEeg*) saves both
 # download volume and ~20 min of XML parsing per run. open_mastr's download
 # and write steps share this dict, so trimming it here affects both.
 UNUSED_BULK_FILES = {
     "anlageneegsolar", "anlageneegspeicher", "anlageneegbiomasse",
     "anlageneegwasser", "anlageneeggeothermiegrubengasdruckentspannung",
+    "anlageneegwind",
 }
-UNUSED_TABLES = ["solar_eeg", "storage_eeg", "biomass_eeg", "hydro_eeg", "gsgk_eeg"]
-DOWNLOAD_TYPES = ["solar", "storage", "storage_units", "biomass", "hydro", "gsgk"]
+UNUSED_TABLES = ["solar_eeg", "storage_eeg", "biomass_eeg", "hydro_eeg", "gsgk_eeg", "wind_eeg"]
+DOWNLOAD_TYPES = ["solar", "storage", "storage_units", "biomass", "hydro", "gsgk", "wind", "permit"]
 
 
 def log(msg, level="INFO"):
@@ -59,7 +60,7 @@ def log(msg, level="INFO"):
 
 
 def skip_unused_bulk_files():
-    for key in ("solar", "storage", "biomass", "hydro", "gsgk"):
+    for key in ("solar", "storage", "biomass", "hydro", "gsgk", "wind"):
         BULK_INCLUDE_TABLES_MAP[key] = [
             f for f in BULK_INCLUDE_TABLES_MAP[key] if f not in UNUSED_BULK_FILES
         ]
@@ -142,20 +143,22 @@ def main():
     mode = "rebuild" if REBUILD else ("full" if FULL_LOAD else "incremental")
     slack_log(f"MaStR Daily Sync gestartet (Modus: {mode}).", level="INFO")
 
-    solar_rc = storage_rc = units_rc = -1
+    solar_rc = storage_rc = units_rc = wind_rc = -1
     try:
         download_mastr_data()
 
         solar_rc = run_subscript("marktstammdatenregister-solar-sync.py")
         storage_rc = run_subscript("marktstammdatenregister-storage-sync.py")
         units_rc = run_subscript("marktstammdatenregister-units-sync.py", "--carrier", "biomass,hydro")
+        # Merges the latest Goal100 release with today's MaStR wind units
+        wind_rc = run_subscript("wind-units-sync.py", "--apply")
 
         duration = round(time.time() - start_time)
-        all_ok = solar_rc == 0 and storage_rc == 0 and units_rc == 0
+        all_ok = solar_rc == 0 and storage_rc == 0 and units_rc == 0 and wind_rc == 0
 
         if all_ok:
             slack_log(
-                f"MaStR Daily Sync erfolgreich abgeschlossen in {duration}s (Solar + Speicher + Biomasse/Wasser, Modus: {mode}).",
+                f"MaStR Daily Sync erfolgreich abgeschlossen in {duration}s (Solar + Speicher + Biomasse/Wasser + Wind, Modus: {mode}).",
                 level="SUCCESS",
             )
         else:
@@ -163,11 +166,12 @@ def main():
                 f"MaStR Daily Sync in {duration}s abgeschlossen (mit Fehlern)\n"
                 f"- Solar:   {'OK' if solar_rc == 0 else f'FEHLER (exit {solar_rc})'}\n"
                 f"- Speicher: {'OK' if storage_rc == 0 else f'FEHLER (exit {storage_rc})'}\n"
-                f"- Biomasse/Wasser: {'OK' if units_rc == 0 else f'FEHLER (exit {units_rc})'}",
+                f"- Biomasse/Wasser: {'OK' if units_rc == 0 else f'FEHLER (exit {units_rc})'}\n"
+                f"- Wind: {'OK' if wind_rc == 0 else f'FEHLER (exit {wind_rc})'}",
                 level="ERROR",
             )
 
-        log(f"Done in {duration}s. solar_rc={solar_rc}, storage_rc={storage_rc}, units_rc={units_rc}")
+        log(f"Done in {duration}s. solar_rc={solar_rc}, storage_rc={storage_rc}, units_rc={units_rc}, wind_rc={wind_rc}")
 
     except Exception as e:
         slack_log(f"Fehler beim MaStR Daily Sync: {e}", level="ERROR")
@@ -177,7 +181,7 @@ def main():
     finally:
         cleanup()
 
-    if solar_rc != 0 or storage_rc != 0 or units_rc != 0:
+    if solar_rc != 0 or storage_rc != 0 or units_rc != 0 or wind_rc != 0:
         sys.exit(1)
 
 

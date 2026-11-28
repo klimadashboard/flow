@@ -695,11 +695,32 @@ def get_existing_by_incident_id(incident_ids):
 def insert_records(records):
     if not records or DRY_RUN:
         return len(records) if DRY_RUN else 0
-    r = requests.post(f"{DIRECTUS_URL}/items/{COLLECTION}", headers=HEADERS, json=records, timeout=120)
-    if r.status_code not in (200, 201, 204):
-        log(f"Insert failed: {r.status_code} - {r.text[:300]}", level="ERROR")
+    try:
+        r = requests.post(f"{DIRECTUS_URL}/items/{COLLECTION}", headers=HEADERS, json=records, timeout=120)
+        if r.status_code in (200, 201, 204):
+            return len(records)
+        batch_error = f"{r.status_code} - {r.text[:300]}"
+    except requests.RequestException as e:
+        batch_error = str(e)[:300]
+    if len(records) == 1:
+        log(f"Insert failed for {records[0].get('incident_id')}: {batch_error}", level="ERROR")
         return 0
-    return len(records)
+
+    # Directus inserts a batch all-or-nothing: one rejected record used to drop
+    # every new incident of the run. Retry one by one so only the bad one is lost.
+    log(f"Batch insert of {len(records)} failed ({batch_error}), retrying one by one.", level="WARNING")
+    inserted = 0
+    for record in records:
+        try:
+            r = requests.post(f"{DIRECTUS_URL}/items/{COLLECTION}", headers=HEADERS, json=record, timeout=60)
+        except requests.RequestException as e:
+            log(f"Insert failed for {record.get('incident_id')}: {str(e)[:300]}", level="ERROR")
+            continue
+        if r.status_code in (200, 201, 204):
+            inserted += 1
+        else:
+            log(f"Insert failed for {record.get('incident_id')}: {r.status_code} - {r.text[:300]}", level="ERROR")
+    return inserted
 
 
 def update_record(record_id, payload):
@@ -846,11 +867,24 @@ def run():
     records = []
     geocode_failures = 0
     for canonical_id, phases in groups.items():
-        record = build_merged_record(canonical_id, phases)
+        # One bad incident (unexpected text, geocoder hiccup, ...) must not abort
+        # the whole run -- that silently dropped every other incident in the feed
+        # for as long as the bad one stayed there.
+        try:
+            record = build_merged_record(canonical_id, phases)
+        except Exception as e:
+            log(f"Vorfall {canonical_id} übersprungen (Zusammenführen fehlgeschlagen): {e}", level="ERROR")
+            continue
         address, category = record.pop("_address_hint"), record.pop("_category_hint")
-        lat, lon, address_full = geocode(
-            address, category, graph, knoten, haltestellen_coords, nominatim_geocode, nominatim_cache
-        )
+        try:
+            lat, lon, address_full = geocode(
+                address, category, graph, knoten, haltestellen_coords, nominatim_geocode, nominatim_cache
+            )
+        except Exception as e:
+            # Still store the incident -- without coordinates, like any other
+            # failed geocode; a later run fills them in (see the lat backfill below).
+            log(f"Geocoding-Fehler für {canonical_id} ('{address}'): {e}", level="WARNING")
+            lat, lon, address_full = None, None, None
         geocode_failed = bool(address) and lat is None and category in GEOCODABLE_CATEGORIES
 
         record.update({
@@ -918,7 +952,9 @@ def run():
 
     inserted = insert_records(to_insert)
     updated = sum(1 for record_id, payload in to_update if update_record(record_id, payload))
-    resolved_by_absence = resolve_absent_incidents({r["incident_id"] for r in records})
+    # All incidents seen in the feed -- not just the ones processed successfully,
+    # or a skipped-but-still-open incident would get a bogus date_fix.
+    resolved_by_absence = resolve_absent_incidents(set(groups))
 
     duration = round(time.time() - start_time)
     summary = (

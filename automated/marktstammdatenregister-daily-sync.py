@@ -24,6 +24,12 @@ from sqlalchemy import text
 from open_mastr import Mastr
 from open_mastr.utils.constants import BULK_INCLUDE_TABLES_MAP
 
+import mastr_download
+
+# Replace open_mastr's download step with one that retries and resumes
+# after the MaStR server resets the connection (see mastr_download.py).
+mastr_download.install()
+
 try:
     from slack_logger import slack_log
 except ImportError:
@@ -73,14 +79,6 @@ def drop_unused_tables(db):
             con.execute(text(f"DROP TABLE IF EXISTS {table}"))
 
 
-def delete_todays_zip():
-    mastr_dir = Path.home() / ".open-MaStR" / "data" / "xml_download"
-    zip_file = mastr_dir / f"Gesamtdatenexport_{datetime.today().strftime('%Y%m%d')}.zip"
-    if zip_file.exists():
-        zip_file.unlink()
-        log(f"Deleted possibly incomplete {zip_file.name}.")
-
-
 def download_mastr_data():
     log("Initializing open-mastr...")
     db = Mastr()
@@ -89,7 +87,8 @@ def download_mastr_data():
     log(f"Downloading {DOWNLOAD_TYPES} from MaStR (single bulk export)...")
     # "storage_units" is a separate open_mastr type (AnlagenStromSpeicher) that
     # carries NutzbareSpeicherkapazitaet. It is not included in "storage".
-    # The MaStR server occasionally resets connections, so retry a few times.
+    # Individual requests are retried/resumed inside mastr_download; this outer
+    # loop only covers longer outages. Staged parts survive between attempts.
     for attempt in range(1, DOWNLOAD_ATTEMPTS + 1):
         try:
             db.download(data=DOWNLOAD_TYPES, bulk_cleansing=True)
@@ -102,7 +101,6 @@ def download_mastr_data():
                 f"Retrying in {DOWNLOAD_RETRY_WAIT}s...",
                 level="WARNING",
             )
-            delete_todays_zip()
             time.sleep(DOWNLOAD_RETRY_WAIT)
     log("MaStR download complete.")
 

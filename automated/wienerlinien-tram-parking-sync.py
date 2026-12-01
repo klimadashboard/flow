@@ -26,6 +26,7 @@ Rows are tagged with `import_status`:
 
 import argparse
 import json
+import math
 import os
 import re
 import sys
@@ -69,6 +70,17 @@ STRASSENKNOTEN_WFS_URL = (
 )
 HALTESTELLEN_CSV_URL = "https://data.wien.gv.at/csv/wienerlinien-ogd-haltestellen.csv"
 DISTRICTS_ASSET_URL = "https://base.klimadashboard.org/assets/bffb703f-85ba-4c75-b471-833da8f4c3ac"
+# Network routes, the same GeoJSON the Falschparker map draws. Tram features name
+# their lines in `lines`, bus/nightbus features in `name`; shared sections list
+# several ("25, 26, 27", "13A, 14A").
+LINE_ROUTE_ASSETS = {
+    "tram": ("https://base.klimadashboard.org/assets/a88d573b-a489-4f70-8d2b-dba1457b1329", "lines"),
+    "bus": ("https://base.klimadashboard.org/assets/50a46351-765e-407f-b0f4-7e4caf557e84", "name"),
+    "nightbus": ("https://base.klimadashboard.org/assets/a9eec122-84d1-4e90-b366-055d8d0da93c", "name"),
+}
+# A geocoded point farther than this from every line WL names is a geocoding
+# error (e.g. "Hauptplatz" for the 26A landed 16 km away) and is dropped.
+MAX_DISTANCE_TO_LINE_M = 500
 
 CACHE_DIR = Path(__file__).parent / ".cache" / "tram_parking"
 STRASSENGRAPH_CACHE = CACHE_DIR / "strassengraph.json"
@@ -172,6 +184,53 @@ def load_districts():
         except (KeyError, ValueError):
             continue
     return polygons
+
+
+def load_line_routes():
+    """{line: [((lon, lat), (lon, lat)), ...]} -- every route segment per line."""
+    routes = {}
+    for kind, (url, field) in LINE_ROUTE_ASSETS.items():
+        cache = CACHE_DIR / f"routes_{kind}.json"
+        if _is_stale(cache, DISTRICTS_MAX_AGE_DAYS * 86400):
+            log(f"Downloading {kind} routes from Directus asset...")
+            _download(url, cache, headers=HEADERS)
+        for feat in json.loads(cache.read_text(encoding="utf-8"))["features"]:
+            names = [n.strip() for n in str((feat.get("properties") or {}).get(field) or "").split(",")]
+            geom = feat.get("geometry") or {}
+            parts = geom.get("coordinates") or []
+            if geom.get("type") == "LineString":
+                parts = [parts]
+            segments = [(c[k - 1][:2], c[k][:2]) for c in parts for k in range(1, len(c))]
+            for name in filter(None, names):
+                routes.setdefault(name, []).extend(segments)
+    return routes
+
+
+def distance_to_lines(lat, lon, lines, routes):
+    """Metres from the point to the nearest route of any of `lines` (comma
+    separated), or None if none of them has a known route."""
+    m_lat = 111320.0
+    m_lon = 111320.0 * math.cos(math.radians(lat))
+    best = None
+    for line in (l.strip() for l in (lines or "").split(",")):
+        for (alon, alat), (blon, blat) in routes.get(line, ()):
+            ax, ay = (alon - lon) * m_lon, (alat - lat) * m_lat
+            dx, dy = (blon - alon) * m_lon, (blat - alat) * m_lat
+            length2 = dx * dx + dy * dy
+            t = max(0.0, min(1.0, -(ax * dx + ay * dy) / length2)) if length2 else 0.0
+            d = math.hypot(ax + t * dx, ay + t * dy)
+            if best is None or d < best:
+                best = d
+    return best
+
+
+def implausible_location(lat, lon, lines, routes):
+    """Distance in metres if the point is too far from every reported line to
+    be right, else None. Unknown lines (no route data) are never rejected."""
+    if lat is None or lon is None or not routes:
+        return None
+    d = distance_to_lines(lat, lon, lines, routes)
+    return round(d) if d is not None and d > MAX_DISTANCE_TO_LINE_M else None
 
 
 def load_nominatim_cache():
@@ -302,7 +361,9 @@ def kategorisiere_ort(ort, ist_haltestelle):
 
 def clean_and_categorize(ort, ist_haltestelle):
     """Shared cleanup/categorization for an already-extracted location string."""
-    ort = ort.strip()
+    # WL text sometimes has double spaces ("Kreuzgasse  62"); Nominatim then
+    # returned a different point than for "Kreuzgasse 62" (350 m off, I20261004-0021).
+    ort = re.sub(r"\s+", " ", ort).strip()
     ort = korrigiere_ort(ort)
     ort = clean_false_hash(ort)
 
@@ -862,6 +923,12 @@ def run():
     graph, knoten = load_strassengraph()
     haltestellen_coords = load_haltestellen()
     district_polygons = load_districts()
+    try:
+        line_routes = load_line_routes()
+    except Exception as e:
+        # only a plausibility check -- don't let a failed download stop the sync
+        log(f"Linienverläufe nicht geladen, Abstandsprüfung entfällt: {e}", level="WARNING")
+        line_routes = {}
     nominatim_geocode = make_nominatim_geocoder()
     nominatim_cache = load_nominatim_cache()
 
@@ -888,6 +955,14 @@ def run():
             # Still store the incident -- without coordinates, like any other
             # failed geocode; a later run fills them in (see the lat backfill below).
             log(f"Geocoding-Fehler für {canonical_id} ('{address}'): {e}", level="WARNING")
+            lat, lon, address_full = None, None, None
+        off_by = implausible_location(lat, lon, record.get("lines"), line_routes)
+        if off_by is not None:
+            log(
+                f"Geocoding verworfen für {canonical_id} ('{address}'): {off_by} m von den "
+                f"Linien {record.get('lines')} entfernt",
+                level="WARNING",
+            )
             lat, lon, address_full = None, None, None
         geocode_failed = bool(address) and lat is None and category in GEOCODABLE_CATEGORIES
 

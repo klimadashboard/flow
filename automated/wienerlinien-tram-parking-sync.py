@@ -80,7 +80,9 @@ LINE_ROUTE_ASSETS = {
 }
 # A geocoded point farther than this from every line WL names is a geocoding
 # error (e.g. "Hauptplatz" for the 26A landed 16 km away) and is dropped.
-MAX_DISTANCE_TO_LINE_M = 500
+# Not lower: within 0.5-3 km there are many correct points the route data
+# doesn't cover (diversions like 37/38 in 2026, outdated routes of 52/43A).
+MAX_DISTANCE_TO_LINE_M = 3000
 
 CACHE_DIR = Path(__file__).parent / ".cache" / "tram_parking"
 STRASSENGRAPH_CACHE = CACHE_DIR / "strassengraph.json"

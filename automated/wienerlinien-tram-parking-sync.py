@@ -189,13 +189,17 @@ def save_nominatim_cache(cache):
 # Location extraction (ported from historische_daten_aufbereiten.py)
 # ---------------------------------------------------------------------------
 
+# A full stop ends the location -- except the one of the abbreviation "St."
+# ("St. Veiter Tor", "Ober St. Veit U"), which used to cut the location to "St".
+SATZENDE = r"(?<!\bSt)\s*\."
+
 REGEX_HALTESTELLE = (
     r"im Haltestellenbereich (.*?)"
-    r"(?:\s*\.|ist die Linie|sind die Linien|ist ein Betrieb|ist ein Fahrbetrieb|fährt die|wird die|kann die)"
+    rf"(?:{SATZENDE}|ist die Linie|sind die Linien|ist ein Betrieb|ist ein Fahrbetrieb|fährt die|wird die|kann die)"
 )
 
 ENDE_MUSTER = (
-    r"(?:\s*\.|ist die Linie|sind die Linien|sind die Linie|werden die Linien|wird die Linie|"
+    rf"(?:{SATZENDE}|ist die Linie|sind die Linien|sind die Linie|werden die Linien|wird die Linie|"
     r"fährt die Linie|fahren die Linien|wird die Straßenbahnlinie|können die Linien|"
     r"ist ein Betrieb|ist ein Fahrbetrieb|fährt die|kann die|sind die Züge|werden die Züge|"
     r"wird die Autobuslinie|sind die Autobuslinien|werden die Busse der|ist derzeit ein Betrieb|"

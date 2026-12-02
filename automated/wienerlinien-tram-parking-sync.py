@@ -26,6 +26,7 @@ Rows are tagged with `import_status`:
 
 import argparse
 import json
+import math
 import os
 import re
 import sys
@@ -69,6 +70,19 @@ STRASSENKNOTEN_WFS_URL = (
 )
 HALTESTELLEN_CSV_URL = "https://data.wien.gv.at/csv/wienerlinien-ogd-haltestellen.csv"
 DISTRICTS_ASSET_URL = "https://base.klimadashboard.org/assets/bffb703f-85ba-4c75-b471-833da8f4c3ac"
+# Network routes, the same GeoJSON the Falschparker map draws. Tram features name
+# their lines in `lines`, bus/nightbus features in `name`; shared sections list
+# several ("25, 26, 27", "13A, 14A").
+LINE_ROUTE_ASSETS = {
+    "tram": ("https://base.klimadashboard.org/assets/a88d573b-a489-4f70-8d2b-dba1457b1329", "lines"),
+    "bus": ("https://base.klimadashboard.org/assets/50a46351-765e-407f-b0f4-7e4caf557e84", "name"),
+    "nightbus": ("https://base.klimadashboard.org/assets/a9eec122-84d1-4e90-b366-055d8d0da93c", "name"),
+}
+# A geocoded point farther than this from every line WL names is a geocoding
+# error (e.g. "Hauptplatz" for the 26A landed 16 km away) and is dropped.
+# Not lower: within 0.5-3 km there are many correct points the route data
+# doesn't cover (diversions like 37/38 in 2026, outdated routes of 52/43A).
+MAX_DISTANCE_TO_LINE_M = 3000
 
 CACHE_DIR = Path(__file__).parent / ".cache" / "tram_parking"
 STRASSENGRAPH_CACHE = CACHE_DIR / "strassengraph.json"
@@ -174,6 +188,53 @@ def load_districts():
     return polygons
 
 
+def load_line_routes():
+    """{line: [((lon, lat), (lon, lat)), ...]} -- every route segment per line."""
+    routes = {}
+    for kind, (url, field) in LINE_ROUTE_ASSETS.items():
+        cache = CACHE_DIR / f"routes_{kind}.json"
+        if _is_stale(cache, DISTRICTS_MAX_AGE_DAYS * 86400):
+            log(f"Downloading {kind} routes from Directus asset...")
+            _download(url, cache, headers=HEADERS)
+        for feat in json.loads(cache.read_text(encoding="utf-8"))["features"]:
+            names = [n.strip() for n in str((feat.get("properties") or {}).get(field) or "").split(",")]
+            geom = feat.get("geometry") or {}
+            parts = geom.get("coordinates") or []
+            if geom.get("type") == "LineString":
+                parts = [parts]
+            segments = [(c[k - 1][:2], c[k][:2]) for c in parts for k in range(1, len(c))]
+            for name in filter(None, names):
+                routes.setdefault(name, []).extend(segments)
+    return routes
+
+
+def distance_to_lines(lat, lon, lines, routes):
+    """Metres from the point to the nearest route of any of `lines` (comma
+    separated), or None if none of them has a known route."""
+    m_lat = 111320.0
+    m_lon = 111320.0 * math.cos(math.radians(lat))
+    best = None
+    for line in (l.strip() for l in (lines or "").split(",")):
+        for (alon, alat), (blon, blat) in routes.get(line, ()):
+            ax, ay = (alon - lon) * m_lon, (alat - lat) * m_lat
+            dx, dy = (blon - alon) * m_lon, (blat - alat) * m_lat
+            length2 = dx * dx + dy * dy
+            t = max(0.0, min(1.0, -(ax * dx + ay * dy) / length2)) if length2 else 0.0
+            d = math.hypot(ax + t * dx, ay + t * dy)
+            if best is None or d < best:
+                best = d
+    return best
+
+
+def implausible_location(lat, lon, lines, routes):
+    """Distance in metres if the point is too far from every reported line to
+    be right, else None. Unknown lines (no route data) are never rejected."""
+    if lat is None or lon is None or not routes:
+        return None
+    d = distance_to_lines(lat, lon, lines, routes)
+    return round(d) if d is not None and d > MAX_DISTANCE_TO_LINE_M else None
+
+
 def load_nominatim_cache():
     if NOMINATIM_CACHE_FILE.exists():
         return json.loads(NOMINATIM_CACHE_FILE.read_text(encoding="utf-8"))
@@ -189,13 +250,17 @@ def save_nominatim_cache(cache):
 # Location extraction (ported from historische_daten_aufbereiten.py)
 # ---------------------------------------------------------------------------
 
+# A full stop ends the location -- except the one of the abbreviation "St."
+# ("St. Veiter Tor", "Ober St. Veit U"), which used to cut the location to "St".
+SATZENDE = r"(?<!\bSt)\s*\."
+
 REGEX_HALTESTELLE = (
     r"im Haltestellenbereich (.*?)"
-    r"(?:\s*\.|ist die Linie|sind die Linien|ist ein Betrieb|ist ein Fahrbetrieb|fährt die|wird die|kann die)"
+    rf"(?:{SATZENDE}|ist die Linie|sind die Linien|ist ein Betrieb|ist ein Fahrbetrieb|fährt die|wird die|kann die)"
 )
 
 ENDE_MUSTER = (
-    r"(?:\s*\.|ist die Linie|sind die Linien|sind die Linie|werden die Linien|wird die Linie|"
+    rf"(?:{SATZENDE}|ist die Linie|sind die Linien|sind die Linie|werden die Linien|wird die Linie|"
     r"fährt die Linie|fahren die Linien|wird die Straßenbahnlinie|können die Linien|"
     r"ist ein Betrieb|ist ein Fahrbetrieb|fährt die|kann die|sind die Züge|werden die Züge|"
     r"wird die Autobuslinie|sind die Autobuslinien|werden die Busse der|ist derzeit ein Betrieb|"
@@ -298,7 +363,9 @@ def kategorisiere_ort(ort, ist_haltestelle):
 
 def clean_and_categorize(ort, ist_haltestelle):
     """Shared cleanup/categorization for an already-extracted location string."""
-    ort = ort.strip()
+    # WL text sometimes has double spaces ("Kreuzgasse  62"); Nominatim then
+    # returned a different point than for "Kreuzgasse 62" (350 m off, I20261004-0021).
+    ort = re.sub(r"\s+", " ", ort).strip()
     ort = korrigiere_ort(ort)
     ort = clean_false_hash(ort)
 
@@ -695,11 +762,32 @@ def get_existing_by_incident_id(incident_ids):
 def insert_records(records):
     if not records or DRY_RUN:
         return len(records) if DRY_RUN else 0
-    r = requests.post(f"{DIRECTUS_URL}/items/{COLLECTION}", headers=HEADERS, json=records, timeout=120)
-    if r.status_code not in (200, 201, 204):
-        log(f"Insert failed: {r.status_code} - {r.text[:300]}", level="ERROR")
+    try:
+        r = requests.post(f"{DIRECTUS_URL}/items/{COLLECTION}", headers=HEADERS, json=records, timeout=120)
+        if r.status_code in (200, 201, 204):
+            return len(records)
+        batch_error = f"{r.status_code} - {r.text[:300]}"
+    except requests.RequestException as e:
+        batch_error = str(e)[:300]
+    if len(records) == 1:
+        log(f"Insert failed for {records[0].get('incident_id')}: {batch_error}", level="ERROR")
         return 0
-    return len(records)
+
+    # Directus inserts a batch all-or-nothing: one rejected record used to drop
+    # every new incident of the run. Retry one by one so only the bad one is lost.
+    log(f"Batch insert of {len(records)} failed ({batch_error}), retrying one by one.", level="WARNING")
+    inserted = 0
+    for record in records:
+        try:
+            r = requests.post(f"{DIRECTUS_URL}/items/{COLLECTION}", headers=HEADERS, json=record, timeout=60)
+        except requests.RequestException as e:
+            log(f"Insert failed for {record.get('incident_id')}: {str(e)[:300]}", level="ERROR")
+            continue
+        if r.status_code in (200, 201, 204):
+            inserted += 1
+        else:
+            log(f"Insert failed for {record.get('incident_id')}: {r.status_code} - {r.text[:300]}", level="ERROR")
+    return inserted
 
 
 def update_record(record_id, payload):
@@ -837,6 +925,12 @@ def run():
     graph, knoten = load_strassengraph()
     haltestellen_coords = load_haltestellen()
     district_polygons = load_districts()
+    try:
+        line_routes = load_line_routes()
+    except Exception as e:
+        # only a plausibility check -- don't let a failed download stop the sync
+        log(f"Linienverläufe nicht geladen, Abstandsprüfung entfällt: {e}", level="WARNING")
+        line_routes = {}
     nominatim_geocode = make_nominatim_geocoder()
     nominatim_cache = load_nominatim_cache()
 
@@ -846,11 +940,32 @@ def run():
     records = []
     geocode_failures = 0
     for canonical_id, phases in groups.items():
-        record = build_merged_record(canonical_id, phases)
+        # One bad incident (unexpected text, geocoder hiccup, ...) must not abort
+        # the whole run -- that silently dropped every other incident in the feed
+        # for as long as the bad one stayed there.
+        try:
+            record = build_merged_record(canonical_id, phases)
+        except Exception as e:
+            log(f"Vorfall {canonical_id} übersprungen (Zusammenführen fehlgeschlagen): {e}", level="ERROR")
+            continue
         address, category = record.pop("_address_hint"), record.pop("_category_hint")
-        lat, lon, address_full = geocode(
-            address, category, graph, knoten, haltestellen_coords, nominatim_geocode, nominatim_cache
-        )
+        try:
+            lat, lon, address_full = geocode(
+                address, category, graph, knoten, haltestellen_coords, nominatim_geocode, nominatim_cache
+            )
+        except Exception as e:
+            # Still store the incident -- without coordinates, like any other
+            # failed geocode; a later run fills them in (see the lat backfill below).
+            log(f"Geocoding-Fehler für {canonical_id} ('{address}'): {e}", level="WARNING")
+            lat, lon, address_full = None, None, None
+        off_by = implausible_location(lat, lon, record.get("lines"), line_routes)
+        if off_by is not None:
+            log(
+                f"Geocoding verworfen für {canonical_id} ('{address}'): {off_by} m von den "
+                f"Linien {record.get('lines')} entfernt",
+                level="WARNING",
+            )
+            lat, lon, address_full = None, None, None
         geocode_failed = bool(address) and lat is None and category in GEOCODABLE_CATEGORIES
 
         record.update({
@@ -918,7 +1033,9 @@ def run():
 
     inserted = insert_records(to_insert)
     updated = sum(1 for record_id, payload in to_update if update_record(record_id, payload))
-    resolved_by_absence = resolve_absent_incidents({r["incident_id"] for r in records})
+    # All incidents seen in the feed -- not just the ones processed successfully,
+    # or a skipped-but-still-open incident would get a bogus date_fix.
+    resolved_by_absence = resolve_absent_incidents(set(groups))
 
     duration = round(time.time() - start_time)
     summary = (

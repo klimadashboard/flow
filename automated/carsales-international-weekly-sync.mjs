@@ -1,4 +1,4 @@
-// Weekly sync of new passenger car registrations by fuel type for ~60 countries/regions into the Directus
+// Twice-weekly sync of new passenger car registrations by fuel type for ~60 countries/regions into the Directus
 // collection `car_registrations_international`.
 //
 // Source: Robbie Andrew, "Collected vehicle registration data" (CC BY 4.0), updated monthly
@@ -11,9 +11,9 @@
 //   internal_combustion / plugin_hybrid / electric.
 // - Only countries whose data changed (row count or sum of values) are replaced, so a run without new data writes nothing.
 //
-// Usage (from the repository root; crontab on the data server, e.g. every Monday 06:00):
+// Usage (from the repository root; crontab on the data server: every Monday and Thursday 06:00):
 //   node automated/carsales-international-weekly-sync.mjs [--dry-run] [--file local.csv]
-//   0 6 * * 1  cd /path/to/flow && node automated/carsales-international-weekly-sync.mjs >> logs/carsales.log 2>&1
+//   0 6 * * 1,4  cd /path/to/flow && node automated/carsales-international-weekly-sync.mjs >> logs/carsales.log 2>&1
 import { readFileSync } from 'node:fs';
 import { client, F } from '../lib/directus.mjs';
 

@@ -113,11 +113,22 @@ const signature = (rows) => {
 const args = process.argv.slice(2);
 const dryRun = args.includes('--dry-run');
 const fileIdx = args.indexOf('--file');
-const text = fileIdx >= 0 ? readFileSync(args[fileIdx + 1], 'utf8') : await (await fetch(DATA_URL)).text();
+async function download() {
+	const res = await fetch(DATA_URL);
+	if (!res.ok) throw new Error(`download failed: HTTP ${res.status} ${DATA_URL}`);
+	return res.text();
+}
+const text = fileIdx >= 0 ? readFileSync(args[fileIdx + 1], 'utf8') : await download();
 
 const rows = parse(text);
 const source = signature(rows);
 console.log(`${new Date().toISOString()} ${COLLECTION}: ${rows.length} rows for ${source.size} states in the source`);
+
+// guard against a broken or truncated download: such a source would otherwise delete the missing states below
+const MIN_STATES = 40;
+if (source.size < MIN_STATES) {
+	throw new Error(`only ${source.size} states in the source (expected at least ${MIN_STATES}) – aborting, nothing written`);
+}
 
 if (dryRun) {
 	for (const [state, x] of [...source].slice(0, 8)) console.log(`  ${state}: ${x.count} rows, latest ${x.last}`);
@@ -136,6 +147,18 @@ const current = new Map(
 		{ count: Number(r.count?.id ?? r.count ?? 0), sum: Number(r.sum?.value ?? 0) }
 	])
 );
+
+// a state whose row count drops sharply is more likely a broken source than a real revision
+for (const [state, x] of source) {
+	const c = current.get(state);
+	if (c && x.count < c.count * 0.8) {
+		throw new Error(`${state}: ${c.count} rows in Directus but only ${x.count} in the source – aborting, nothing written`);
+	}
+}
+const removed = [...current.keys()].filter((state) => !source.has(state));
+if (removed.length > 3) {
+	throw new Error(`${removed.length} states missing from the source (${removed.join(', ')}) – aborting, nothing written`);
+}
 
 let changed = 0;
 for (const [state, x] of source) {

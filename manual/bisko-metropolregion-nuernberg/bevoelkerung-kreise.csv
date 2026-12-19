@@ -1,0 +1,443 @@
+ags,name,year,population
+09361,"Amberg, kreisfreie Stadt",2000,43794
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2000,43030
+09371,"Amberg-Sulzbach, Landkreis",2000,108899
+09373,"Neumarkt i.d.OPf., Landkreis",2000,126369
+09374,"Neustadt a.d.Waldnaab, Landkreis",2000,101011
+09377,"Tirschenreuth, Landkreis",2000,79993
+09461,"Bamberg, kreisfreie Stadt",2000,69036
+09462,"Bayreuth, kreisfreie Stadt",2000,74153
+09463,"Coburg, kreisfreie Stadt",2000,42756
+09464,"Hof, kreisfreie Stadt",2000,50741
+09471,"Bamberg, Landkreis",2000,142372
+09472,"Bayreuth, Landkreis",2000,109124
+09473,"Coburg, Landkreis",2000,92243
+09474,"Forchheim, Landkreis",2000,112500
+09475,"Hof, Landkreis",2000,109026
+09476,"Kronach, Landkreis",2000,75591
+09477,"Kulmbach, Landkreis",2000,78825
+09478,"Lichtenfels, Landkreis",2000,70840
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2000,86044
+09561,"Ansbach, kreisfreie Stadt",2000,40165
+09562,"Erlangen, kreisfreie Stadt",2000,100778
+09563,"Fürth, kreisfreie Stadt",2000,110477
+09564,"Nürnberg, kreisfreie Stadt",2000,488400
+09565,"Schwabach, kreisfreie Stadt",2000,38213
+09571,"Ansbach, Landkreis",2000,183207
+09572,"Erlangen-Höchstadt, Landkreis",2000,128939
+09573,"Fürth, Landkreis",2000,112896
+09574,"Nürnberger Land, Landkreis",2000,168024
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2000,98671
+09576,"Roth, Landkreis",2000,124187
+09577,"Weißenburg-Gunzenhausen, Landkreis",2000,95109
+09674,"Haßberge, Landkreis",2000,88509
+09675,"Kitzingen, Landkreis",2000,88986
+16072,"Sonneberg, Landkreis",2000,67833
+09361,"Amberg, kreisfreie Stadt",2007,44216
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2007,42445
+09371,"Amberg-Sulzbach, Landkreis",2007,107069
+09373,"Neumarkt i.d.OPf., Landkreis",2007,128488
+09374,"Neustadt a.d.Waldnaab, Landkreis",2007,99007
+09377,"Tirschenreuth, Landkreis",2007,76549
+09461,"Bamberg, kreisfreie Stadt",2007,69884
+09462,"Bayreuth, kreisfreie Stadt",2007,73097
+09463,"Coburg, kreisfreie Stadt",2007,41283
+09464,"Hof, kreisfreie Stadt",2007,47744
+09471,"Bamberg, Landkreis",2007,144949
+09472,"Bayreuth, Landkreis",2007,107649
+09473,"Coburg, Landkreis",2007,90244
+09474,"Forchheim, Landkreis",2007,113389
+09475,"Hof, Landkreis",2007,103686
+09476,"Kronach, Landkreis",2007,72289
+09477,"Kulmbach, Landkreis",2007,76153
+09478,"Lichtenfels, Landkreis",2007,69045
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2007,79433
+09561,"Ansbach, kreisfreie Stadt",2007,40330
+09562,"Erlangen, kreisfreie Stadt",2007,104650
+09563,"Fürth, kreisfreie Stadt",2007,114130
+09564,"Nürnberg, kreisfreie Stadt",2007,503110
+09565,"Schwabach, kreisfreie Stadt",2007,38753
+09571,"Ansbach, Landkreis",2007,182293
+09572,"Erlangen-Höchstadt, Landkreis",2007,130873
+09573,"Fürth, Landkreis",2007,114483
+09574,"Nürnberger Land, Landkreis",2007,167444
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2007,99106
+09576,"Roth, Landkreis",2007,125240
+09577,"Weißenburg-Gunzenhausen, Landkreis",2007,93711
+09674,"Haßberge, Landkreis",2007,86477
+09675,"Kitzingen, Landkreis",2007,89293
+16072,"Sonneberg, Landkreis",2007,62384
+09361,"Amberg, kreisfreie Stadt",2013,41592
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2013,41726
+09371,"Amberg-Sulzbach, Landkreis",2013,103074
+09373,"Neumarkt i.d.OPf., Landkreis",2013,127826
+09374,"Neustadt a.d.Waldnaab, Landkreis",2013,95447
+09377,"Tirschenreuth, Landkreis",2013,73457
+09461,"Bamberg, kreisfreie Stadt",2013,71167
+09462,"Bayreuth, kreisfreie Stadt",2013,71572
+09463,"Coburg, kreisfreie Stadt",2013,40994
+09464,"Hof, kreisfreie Stadt",2013,44522
+09471,"Bamberg, Landkreis",2013,144425
+09472,"Bayreuth, Landkreis",2013,104637
+09473,"Coburg, Landkreis",2013,86719
+09474,"Forchheim, Landkreis",2013,113424
+09475,"Hof, Landkreis",2013,97096
+09476,"Kronach, Landkreis",2013,68484
+09477,"Kulmbach, Landkreis",2013,72898
+09478,"Lichtenfels, Landkreis",2013,66644
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2013,73783
+09561,"Ansbach, kreisfreie Stadt",2013,39839
+09562,"Erlangen, kreisfreie Stadt",2013,105624
+09563,"Fürth, kreisfreie Stadt",2013,119808
+09564,"Nürnberg, kreisfreie Stadt",2013,498876
+09565,"Schwabach, kreisfreie Stadt",2013,39546
+09571,"Ansbach, Landkreis",2013,178914
+09572,"Erlangen-Höchstadt, Landkreis",2013,132012
+09573,"Fürth, Landkreis",2013,114513
+09574,"Nürnberger Land, Landkreis",2013,165000
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2013,97482
+09576,"Roth, Landkreis",2013,123431
+09577,"Weißenburg-Gunzenhausen, Landkreis",2013,92331
+09674,"Haßberge, Landkreis",2013,84090
+09675,"Kitzingen, Landkreis",2013,88097
+16072,"Sonneberg, Landkreis",2013,57252
+09361,"Amberg, kreisfreie Stadt",2015,41861
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2015,42055
+09371,"Amberg-Sulzbach, Landkreis",2015,103568
+09373,"Neumarkt i.d.OPf., Landkreis",2015,130385
+09374,"Neustadt a.d.Waldnaab, Landkreis",2015,95078
+09377,"Tirschenreuth, Landkreis",2015,73314
+09461,"Bamberg, kreisfreie Stadt",2015,73331
+09462,"Bayreuth, kreisfreie Stadt",2015,72148
+09463,"Coburg, kreisfreie Stadt",2015,41257
+09464,"Hof, kreisfreie Stadt",2015,44660
+09471,"Bamberg, Landkreis",2015,145570
+09472,"Bayreuth, Landkreis",2015,104306
+09473,"Coburg, Landkreis",2015,86599
+09474,"Forchheim, Landkreis",2015,114834
+09475,"Hof, Landkreis",2015,96429
+09476,"Kronach, Landkreis",2015,67916
+09477,"Kulmbach, Landkreis",2015,72468
+09478,"Lichtenfels, Landkreis",2015,66655
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2015,73185
+09561,"Ansbach, kreisfreie Stadt",2015,41159
+09562,"Erlangen, kreisfreie Stadt",2015,108336
+09563,"Fürth, kreisfreie Stadt",2015,124171
+09564,"Nürnberg, kreisfreie Stadt",2015,509975
+09565,"Schwabach, kreisfreie Stadt",2015,40428
+09571,"Ansbach, Landkreis",2015,181314
+09572,"Erlangen-Höchstadt, Landkreis",2015,134136
+09573,"Fürth, Landkreis",2015,114291
+09574,"Nürnberger Land, Landkreis",2015,167643
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2015,98751
+09576,"Roth, Landkreis",2015,125140
+09577,"Weißenburg-Gunzenhausen, Landkreis",2015,93342
+09674,"Haßberge, Landkreis",2015,84581
+09675,"Kitzingen, Landkreis",2015,89306
+16072,"Sonneberg, Landkreis",2015,56818
+09361,"Amberg, kreisfreie Stadt",2017,42248
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2017,42543
+09371,"Amberg-Sulzbach, Landkreis",2017,102836
+09373,"Neumarkt i.d.OPf., Landkreis",2017,132644
+09374,"Neustadt a.d.Waldnaab, Landkreis",2017,94486
+09377,"Tirschenreuth, Landkreis",2017,72730
+09461,"Bamberg, kreisfreie Stadt",2017,77179
+09462,"Bayreuth, kreisfreie Stadt",2017,73999
+09463,"Coburg, kreisfreie Stadt",2017,41236
+09464,"Hof, kreisfreie Stadt",2017,45950
+09471,"Bamberg, Landkreis",2017,146584
+09472,"Bayreuth, Landkreis",2017,103805
+09473,"Coburg, Landkreis",2017,86885
+09474,"Forchheim, Landkreis",2017,115681
+09475,"Hof, Landkreis",2017,95773
+09476,"Kronach, Landkreis",2017,67474
+09477,"Kulmbach, Landkreis",2017,72012
+09478,"Lichtenfels, Landkreis",2017,66777
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2017,73485
+09561,"Ansbach, kreisfreie Stadt",2017,41652
+09562,"Erlangen, kreisfreie Stadt",2017,110998
+09563,"Fürth, kreisfreie Stadt",2017,126526
+09564,"Nürnberg, kreisfreie Stadt",2017,515201
+09565,"Schwabach, kreisfreie Stadt",2017,40781
+09571,"Ansbach, Landkreis",2017,183256
+09572,"Erlangen-Höchstadt, Landkreis",2017,135334
+09573,"Fürth, Landkreis",2017,116193
+09574,"Nürnberger Land, Landkreis",2017,169752
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2017,99641
+09576,"Roth, Landkreis",2017,126101
+09577,"Weißenburg-Gunzenhausen, Landkreis",2017,94208
+09674,"Haßberge, Landkreis",2017,84464
+09675,"Kitzingen, Landkreis",2017,90429
+16072,"Sonneberg, Landkreis",2017,56361
+09361,"Amberg, kreisfreie Stadt",2018,41970
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2018,42520
+09371,"Amberg-Sulzbach, Landkreis",2018,103109
+09373,"Neumarkt i.d.OPf., Landkreis",2018,133561
+09374,"Neustadt a.d.Waldnaab, Landkreis",2018,94352
+09377,"Tirschenreuth, Landkreis",2018,72504
+09461,"Bamberg, kreisfreie Stadt",2018,77592
+09462,"Bayreuth, kreisfreie Stadt",2018,74657
+09463,"Coburg, kreisfreie Stadt",2018,41249
+09464,"Hof, kreisfreie Stadt",2018,45930
+09471,"Bamberg, Landkreis",2018,147086
+09472,"Bayreuth, Landkreis",2018,103656
+09473,"Coburg, Landkreis",2018,86906
+09474,"Forchheim, Landkreis",2018,116099
+09475,"Hof, Landkreis",2018,95311
+09476,"Kronach, Landkreis",2018,67135
+09477,"Kulmbach, Landkreis",2018,71845
+09478,"Lichtenfels, Landkreis",2018,66838
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2018,73178
+09561,"Ansbach, kreisfreie Stadt",2018,41847
+09562,"Erlangen, kreisfreie Stadt",2018,111962
+09563,"Fürth, kreisfreie Stadt",2018,127748
+09564,"Nürnberg, kreisfreie Stadt",2018,518365
+09565,"Schwabach, kreisfreie Stadt",2018,40792
+09571,"Ansbach, Landkreis",2018,183949
+09572,"Erlangen-Höchstadt, Landkreis",2018,136271
+09573,"Fürth, Landkreis",2018,117387
+09574,"Nürnberger Land, Landkreis",2018,170365
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2018,100364
+09576,"Roth, Landkreis",2018,126958
+09577,"Weißenburg-Gunzenhausen, Landkreis",2018,94393
+09674,"Haßberge, Landkreis",2018,84599
+09675,"Kitzingen, Landkreis",2018,90909
+16072,"Sonneberg, Landkreis",2018,56196
+09361,"Amberg, kreisfreie Stadt",2019,42207
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2019,42743
+09371,"Amberg-Sulzbach, Landkreis",2019,103049
+09373,"Neumarkt i.d.OPf., Landkreis",2019,134573
+09374,"Neustadt a.d.Waldnaab, Landkreis",2019,94450
+09377,"Tirschenreuth, Landkreis",2019,72046
+09461,"Bamberg, kreisfreie Stadt",2019,77373
+09462,"Bayreuth, kreisfreie Stadt",2019,74783
+09463,"Coburg, kreisfreie Stadt",2019,41072
+09464,"Hof, kreisfreie Stadt",2019,45825
+09471,"Bamberg, Landkreis",2019,147163
+09472,"Bayreuth, Landkreis",2019,103664
+09473,"Coburg, Landkreis",2019,86747
+09474,"Forchheim, Landkreis",2019,116203
+09475,"Hof, Landkreis",2019,94801
+09476,"Kronach, Landkreis",2019,66743
+09477,"Kulmbach, Landkreis",2019,71566
+09478,"Lichtenfels, Landkreis",2019,66776
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2019,72655
+09561,"Ansbach, kreisfreie Stadt",2019,41798
+09562,"Erlangen, kreisfreie Stadt",2019,112528
+09563,"Fürth, kreisfreie Stadt",2019,128497
+09564,"Nürnberg, kreisfreie Stadt",2019,518370
+09565,"Schwabach, kreisfreie Stadt",2019,40981
+09571,"Ansbach, Landkreis",2019,184591
+09572,"Erlangen-Höchstadt, Landkreis",2019,137262
+09573,"Fürth, Landkreis",2019,117853
+09574,"Nürnberger Land, Landkreis",2019,170792
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2019,101014
+09576,"Roth, Landkreis",2019,126749
+09577,"Weißenburg-Gunzenhausen, Landkreis",2019,94734
+09674,"Haßberge, Landkreis",2019,84384
+09675,"Kitzingen, Landkreis",2019,91155
+16072,"Sonneberg, Landkreis",2019,57717
+09361,"Amberg, kreisfreie Stadt",2020,42052
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2020,42535
+09371,"Amberg-Sulzbach, Landkreis",2020,102998
+09373,"Neumarkt i.d.OPf., Landkreis",2020,135225
+09374,"Neustadt a.d.Waldnaab, Landkreis",2020,94645
+09377,"Tirschenreuth, Landkreis",2020,71696
+09461,"Bamberg, kreisfreie Stadt",2020,76674
+09462,"Bayreuth, kreisfreie Stadt",2020,74048
+09463,"Coburg, kreisfreie Stadt",2020,40842
+09464,"Hof, kreisfreie Stadt",2020,45173
+09471,"Bamberg, Landkreis",2020,147497
+09472,"Bayreuth, Landkreis",2020,103679
+09473,"Coburg, Landkreis",2020,86571
+09474,"Forchheim, Landkreis",2020,116600
+09475,"Hof, Landkreis",2020,94522
+09476,"Kronach, Landkreis",2020,66355
+09477,"Kulmbach, Landkreis",2020,71428
+09478,"Lichtenfels, Landkreis",2020,66722
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2020,71974
+09561,"Ansbach, kreisfreie Stadt",2020,41681
+09562,"Erlangen, kreisfreie Stadt",2020,112385
+09563,"Fürth, kreisfreie Stadt",2020,128223
+09564,"Nürnberg, kreisfreie Stadt",2020,515543
+09565,"Schwabach, kreisfreie Stadt",2020,41056
+09571,"Ansbach, Landkreis",2020,185316
+09572,"Erlangen-Höchstadt, Landkreis",2020,138105
+09573,"Fürth, Landkreis",2020,118695
+09574,"Nürnberger Land, Landkreis",2020,171143
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2020,101272
+09576,"Roth, Landkreis",2020,127168
+09577,"Weißenburg-Gunzenhausen, Landkreis",2020,95117
+09674,"Haßberge, Landkreis",2020,84275
+09675,"Kitzingen, Landkreis",2020,91696
+16072,"Sonneberg, Landkreis",2020,57044
+09361,"Amberg, kreisfreie Stadt",2021,41994
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2021,42472
+09371,"Amberg-Sulzbach, Landkreis",2021,103277
+09373,"Neumarkt i.d.OPf., Landkreis",2021,136062
+09374,"Neustadt a.d.Waldnaab, Landkreis",2021,94838
+09377,"Tirschenreuth, Landkreis",2021,71648
+09461,"Bamberg, kreisfreie Stadt",2021,77749
+09462,"Bayreuth, kreisfreie Stadt",2021,73909
+09463,"Coburg, kreisfreie Stadt",2021,40955
+09464,"Hof, kreisfreie Stadt",2021,45125
+09471,"Bamberg, Landkreis",2021,147697
+09472,"Bayreuth, Landkreis",2021,103648
+09473,"Coburg, Landkreis",2021,86544
+09474,"Forchheim, Landkreis",2021,116753
+09475,"Hof, Landkreis",2021,93907
+09476,"Kronach, Landkreis",2021,66091
+09477,"Kulmbach, Landkreis",2021,71328
+09478,"Lichtenfels, Landkreis",2021,66741
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2021,71482
+09561,"Ansbach, kreisfreie Stadt",2021,41662
+09562,"Erlangen, kreisfreie Stadt",2021,113292
+09563,"Fürth, kreisfreie Stadt",2021,129122
+09564,"Nürnberg, kreisfreie Stadt",2021,510632
+09565,"Schwabach, kreisfreie Stadt",2021,41146
+09571,"Ansbach, Landkreis",2021,186279
+09572,"Erlangen-Höchstadt, Landkreis",2021,139323
+09573,"Fürth, Landkreis",2021,119432
+09574,"Nürnberger Land, Landkreis",2021,171424
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2021,101788
+09576,"Roth, Landkreis",2021,127520
+09577,"Weißenburg-Gunzenhausen, Landkreis",2021,95523
+09674,"Haßberge, Landkreis",2021,84284
+09675,"Kitzingen, Landkreis",2021,91980
+16072,"Sonneberg, Landkreis",2021,56504
+09361,"Amberg, kreisfreie Stadt",2022,42080
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2022,42251
+09371,"Amberg-Sulzbach, Landkreis",2022,103621
+09373,"Neumarkt i.d.OPf., Landkreis",2022,136901
+09374,"Neustadt a.d.Waldnaab, Landkreis",2022,95742
+09377,"Tirschenreuth, Landkreis",2022,72561
+09461,"Bamberg, kreisfreie Stadt",2022,74405
+09462,"Bayreuth, kreisfreie Stadt",2022,72661
+09463,"Coburg, kreisfreie Stadt",2022,40618
+09464,"Hof, kreisfreie Stadt",2022,46151
+09471,"Bamberg, Landkreis",2022,147269
+09472,"Bayreuth, Landkreis",2022,103106
+09473,"Coburg, Landkreis",2022,84341
+09474,"Forchheim, Landkreis",2022,115457
+09475,"Hof, Landkreis",2022,92905
+09476,"Kronach, Landkreis",2022,65087
+09477,"Kulmbach, Landkreis",2022,71439
+09478,"Lichtenfels, Landkreis",2022,67466
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2022,70963
+09561,"Ansbach, kreisfreie Stadt",2022,39596
+09562,"Erlangen, kreisfreie Stadt",2022,113911
+09563,"Fürth, kreisfreie Stadt",2022,131060
+09564,"Nürnberg, kreisfreie Stadt",2022,523734
+09565,"Schwabach, kreisfreie Stadt",2022,40812
+09571,"Ansbach, Landkreis",2022,186359
+09572,"Erlangen-Höchstadt, Landkreis",2022,137981
+09573,"Fürth, Landkreis",2022,117602
+09574,"Nürnberger Land, Landkreis",2022,168856
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2022,100568
+09576,"Roth, Landkreis",2022,127472
+09577,"Weißenburg-Gunzenhausen, Landkreis",2022,94468
+09674,"Haßberge, Landkreis",2022,83258
+09675,"Kitzingen, Landkreis",2022,90576
+16072,"Sonneberg, Landkreis",2022,56412
+09361,"Amberg, kreisfreie Stadt",2023,42217
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2023,42430
+09371,"Amberg-Sulzbach, Landkreis",2023,104127
+09373,"Neumarkt i.d.OPf., Landkreis",2023,138214
+09374,"Neustadt a.d.Waldnaab, Landkreis",2023,96209
+09377,"Tirschenreuth, Landkreis",2023,72545
+09461,"Bamberg, kreisfreie Stadt",2023,75087
+09462,"Bayreuth, kreisfreie Stadt",2023,73074
+09463,"Coburg, kreisfreie Stadt",2023,40907
+09464,"Hof, kreisfreie Stadt",2023,46484
+09471,"Bamberg, Landkreis",2023,148017
+09472,"Bayreuth, Landkreis",2023,103269
+09473,"Coburg, Landkreis",2023,84518
+09474,"Forchheim, Landkreis",2023,116284
+09475,"Hof, Landkreis",2023,92675
+09476,"Kronach, Landkreis",2023,65009
+09477,"Kulmbach, Landkreis",2023,71752
+09478,"Lichtenfels, Landkreis",2023,67716
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2023,70959
+09561,"Ansbach, kreisfreie Stadt",2023,39700
+09562,"Erlangen, kreisfreie Stadt",2023,115314
+09563,"Fürth, kreisfreie Stadt",2023,131712
+09564,"Nürnberg, kreisfreie Stadt",2023,526606
+09565,"Schwabach, kreisfreie Stadt",2023,40994
+09571,"Ansbach, Landkreis",2023,187340
+09572,"Erlangen-Höchstadt, Landkreis",2023,138581
+09573,"Fürth, Landkreis",2023,117617
+09574,"Nürnberger Land, Landkreis",2023,169193
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2023,100982
+09576,"Roth, Landkreis",2023,128438
+09577,"Weißenburg-Gunzenhausen, Landkreis",2023,94670
+09674,"Haßberge, Landkreis",2023,83673
+09675,"Kitzingen, Landkreis",2023,91197
+16072,"Sonneberg, Landkreis",2023,55959
+09361,"Amberg, kreisfreie Stadt",2024,42553
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2024,42444
+09371,"Amberg-Sulzbach, Landkreis",2024,103982
+09373,"Neumarkt i.d.OPf., Landkreis",2024,138693
+09374,"Neustadt a.d.Waldnaab, Landkreis",2024,96049
+09377,"Tirschenreuth, Landkreis",2024,72210
+09461,"Bamberg, kreisfreie Stadt",2024,77150
+09462,"Bayreuth, kreisfreie Stadt",2024,72940
+09463,"Coburg, kreisfreie Stadt",2024,41064
+09464,"Hof, kreisfreie Stadt",2024,46778
+09471,"Bamberg, Landkreis",2024,147777
+09472,"Bayreuth, Landkreis",2024,103215
+09473,"Coburg, Landkreis",2024,84468
+09474,"Forchheim, Landkreis",2024,116184
+09475,"Hof, Landkreis",2024,92191
+09476,"Kronach, Landkreis",2024,64545
+09477,"Kulmbach, Landkreis",2024,71518
+09478,"Lichtenfels, Landkreis",2024,67379
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2024,70549
+09561,"Ansbach, kreisfreie Stadt",2024,40742
+09562,"Erlangen, kreisfreie Stadt",2024,115928
+09563,"Fürth, kreisfreie Stadt",2024,132036
+09564,"Nürnberg, kreisfreie Stadt",2024,529508
+09565,"Schwabach, kreisfreie Stadt",2024,40835
+09571,"Ansbach, Landkreis",2024,187633
+09572,"Erlangen-Höchstadt, Landkreis",2024,138325
+09573,"Fürth, Landkreis",2024,117719
+09574,"Nürnberger Land, Landkreis",2024,168813
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2024,101043
+09576,"Roth, Landkreis",2024,128632
+09577,"Weißenburg-Gunzenhausen, Landkreis",2024,94695
+09674,"Haßberge, Landkreis",2024,83869
+09675,"Kitzingen, Landkreis",2024,91287
+16072,"Sonneberg, Landkreis",2024,54964
+09361,"Amberg, kreisfreie Stadt",2025,42631
+09363,"Weiden i.d.OPf., kreisfreie Stadt",2025,42453
+09371,"Amberg-Sulzbach, Landkreis",2025,103788
+09373,"Neumarkt i.d.OPf., Landkreis",2025,138902
+09374,"Neustadt a.d.Waldnaab, Landkreis",2025,95657
+09377,"Tirschenreuth, Landkreis",2025,71768
+09461,"Bamberg, kreisfreie Stadt",2025,77218
+09462,"Bayreuth, kreisfreie Stadt",2025,72919
+09463,"Coburg, kreisfreie Stadt",2025,40970
+09464,"Hof, kreisfreie Stadt",2025,46624
+09471,"Bamberg, Landkreis",2025,147319
+09472,"Bayreuth, Landkreis",2025,102756
+09473,"Coburg, Landkreis",2025,83687
+09474,"Forchheim, Landkreis",2025,116602
+09475,"Hof, Landkreis",2025,91582
+09476,"Kronach, Landkreis",2025,63806
+09477,"Kulmbach, Landkreis",2025,70997
+09478,"Lichtenfels, Landkreis",2025,67114
+09479,"Wunsiedel i.Fichtelgebirge, Landkreis",2025,69990
+09561,"Ansbach, kreisfreie Stadt",2025,40554
+09562,"Erlangen, kreisfreie Stadt",2025,116450
+09563,"Fürth, kreisfreie Stadt",2025,131344
+09564,"Nürnberg, kreisfreie Stadt",2025,531159
+09565,"Schwabach, kreisfreie Stadt",2025,40702
+09571,"Ansbach, Landkreis",2025,187487
+09572,"Erlangen-Höchstadt, Landkreis",2025,138365
+09573,"Fürth, Landkreis",2025,117787
+09574,"Nürnberger Land, Landkreis",2025,168282
+09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",2025,100767
+09576,"Roth, Landkreis",2025,128210
+09577,"Weißenburg-Gunzenhausen, Landkreis",2025,94407
+09674,"Haßberge, Landkreis",2025,83390
+09675,"Kitzingen, Landkreis",2025,91471
+16072,"Sonneberg, Landkreis",2025,54249

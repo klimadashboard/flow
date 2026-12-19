@@ -9,3 +9,4 @@ git.sh
 # population import: large raw downloads (see manual/import-population.py for URLs)
 manual/population/de/*.ffcsv
 manual/population/de/gv_gemeinden.csv
+/manual/__pycache__/

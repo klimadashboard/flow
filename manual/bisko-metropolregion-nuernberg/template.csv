@@ -1,0 +1,7 @@
+year,sector,carrier,metric,value,unit,note
+2023,haushalte,,emissions,,t CO2e,
+2023,ghdi,,emissions,,t CO2e,
+2023,verkehr,,emissions,,t CO2e,
+2023,gesamt,,emissions,,t CO2e,Kontrollsumme
+2023,haushalte,strom,energy,,MWh,
+2023,gesamt,,emissions_per_capita,,t CO2e/EW,

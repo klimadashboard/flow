@@ -1,0 +1,397 @@
+year,sector,carrier,metric,value,unit,note
+1990,ghdi,strom,energy,12623385,MWh,PDF Tab. Abb. 8/9
+2000,ghdi,strom,energy,13798338,MWh,PDF Tab. Abb. 8/9
+2007,ghdi,strom,energy,14551913,MWh,PDF Tab. Abb. 8/9
+2013,ghdi,strom,energy,14054500,MWh,PDF Tab. Abb. 8/9
+2015,ghdi,strom,energy,14424289,MWh,PDF Tab. Abb. 8/9
+2017,ghdi,strom,energy,14273293,MWh,PDF Tab. Abb. 8/9
+2018,ghdi,strom,energy,14237830,MWh,PDF Tab. Abb. 8/9
+2019,ghdi,strom,energy,14235973,MWh,PDF Tab. Abb. 8/9
+2020,ghdi,strom,energy,13418381,MWh,PDF Tab. Abb. 8/9
+2021,ghdi,strom,energy,13716614,MWh,PDF Tab. Abb. 8/9
+2022,ghdi,strom,energy,13526709,MWh,PDF Tab. Abb. 8/9
+1990,ghdi,erdgas,energy,13816749,MWh,PDF Tab. Abb. 8/9
+2000,ghdi,erdgas,energy,15769862,MWh,PDF Tab. Abb. 8/9
+2007,ghdi,erdgas,energy,15174977,MWh,PDF Tab. Abb. 8/9
+2013,ghdi,erdgas,energy,13834765,MWh,PDF Tab. Abb. 8/9
+2015,ghdi,erdgas,energy,14975114,MWh,PDF Tab. Abb. 8/9
+2017,ghdi,erdgas,energy,13792099,MWh,PDF Tab. Abb. 8/9
+2018,ghdi,erdgas,energy,13492766,MWh,PDF Tab. Abb. 8/9
+2019,ghdi,erdgas,energy,11819396,MWh,PDF Tab. Abb. 8/9
+2020,ghdi,erdgas,energy,11194628,MWh,PDF Tab. Abb. 8/9
+2021,ghdi,erdgas,energy,10446476,MWh,PDF Tab. Abb. 8/9
+2022,ghdi,erdgas,energy,8921988,MWh,PDF Tab. Abb. 8/9
+1990,ghdi,fernwaerme,energy,1058655,MWh,PDF Tab. Abb. 8/9
+2000,ghdi,fernwaerme,energy,1613552,MWh,PDF Tab. Abb. 8/9
+2007,ghdi,fernwaerme,energy,1281462,MWh,PDF Tab. Abb. 8/9
+2013,ghdi,fernwaerme,energy,1299014,MWh,PDF Tab. Abb. 8/9
+2015,ghdi,fernwaerme,energy,1473858,MWh,PDF Tab. Abb. 8/9
+2017,ghdi,fernwaerme,energy,1689287,MWh,PDF Tab. Abb. 8/9
+2018,ghdi,fernwaerme,energy,1643400,MWh,PDF Tab. Abb. 8/9
+2019,ghdi,fernwaerme,energy,1646950,MWh,PDF Tab. Abb. 8/9
+2020,ghdi,fernwaerme,energy,1635486,MWh,PDF Tab. Abb. 8/9
+2021,ghdi,fernwaerme,energy,1670364,MWh,PDF Tab. Abb. 8/9
+2022,ghdi,fernwaerme,energy,1644600,MWh,PDF Tab. Abb. 8/9
+1990,ghdi,heizoel,energy,8723069,MWh,PDF Tab. Abb. 8/9
+2000,ghdi,heizoel,energy,7766794,MWh,PDF Tab. Abb. 8/9
+2007,ghdi,heizoel,energy,7787389,MWh,PDF Tab. Abb. 8/9
+2013,ghdi,heizoel,energy,6346906,MWh,PDF Tab. Abb. 8/9
+2015,ghdi,heizoel,energy,5039648,MWh,PDF Tab. Abb. 8/9
+2017,ghdi,heizoel,energy,5162036,MWh,PDF Tab. Abb. 8/9
+2018,ghdi,heizoel,energy,5327566,MWh,PDF Tab. Abb. 8/9
+2019,ghdi,heizoel,energy,4784854,MWh,PDF Tab. Abb. 8/9
+2020,ghdi,heizoel,energy,4374108,MWh,PDF Tab. Abb. 8/9
+2021,ghdi,heizoel,energy,3920570,MWh,PDF Tab. Abb. 8/9
+2022,ghdi,heizoel,energy,4121552,MWh,PDF Tab. Abb. 8/9
+1990,ghdi,kohle,energy,1903047,MWh,PDF Tab. Abb. 8/9
+2000,ghdi,kohle,energy,42483,MWh,PDF Tab. Abb. 8/9
+2007,ghdi,kohle,energy,281128,MWh,PDF Tab. Abb. 8/9
+2013,ghdi,kohle,energy,106597,MWh,PDF Tab. Abb. 8/9
+2015,ghdi,kohle,energy,135246,MWh,PDF Tab. Abb. 8/9
+2017,ghdi,kohle,energy,145598,MWh,PDF Tab. Abb. 8/9
+2018,ghdi,kohle,energy,154320,MWh,PDF Tab. Abb. 8/9
+2019,ghdi,kohle,energy,153133,MWh,PDF Tab. Abb. 8/9
+2020,ghdi,kohle,energy,152542,MWh,PDF Tab. Abb. 8/9
+2021,ghdi,kohle,energy,176948,MWh,PDF Tab. Abb. 8/9
+2022,ghdi,kohle,energy,201886,MWh,PDF Tab. Abb. 8/9
+1990,ghdi,umweltwaerme,energy,0,MWh,PDF Tab. Abb. 8/9
+2000,ghdi,umweltwaerme,energy,0,MWh,PDF Tab. Abb. 8/9
+2007,ghdi,umweltwaerme,energy,0,MWh,PDF Tab. Abb. 8/9
+2013,ghdi,umweltwaerme,energy,103500,MWh,PDF Tab. Abb. 8/9
+2015,ghdi,umweltwaerme,energy,162750,MWh,PDF Tab. Abb. 8/9
+2017,ghdi,umweltwaerme,energy,180000,MWh,PDF Tab. Abb. 8/9
+2018,ghdi,umweltwaerme,energy,218000,MWh,PDF Tab. Abb. 8/9
+2019,ghdi,umweltwaerme,energy,267207,MWh,PDF Tab. Abb. 8/9
+2020,ghdi,umweltwaerme,energy,255334,MWh,PDF Tab. Abb. 8/9
+2021,ghdi,umweltwaerme,energy,268029,MWh,PDF Tab. Abb. 8/9
+2022,ghdi,umweltwaerme,energy,289631,MWh,PDF Tab. Abb. 8/9
+1990,ghdi,ee_waerme,energy,342785,MWh,PDF Tab. Abb. 8/9
+2000,ghdi,ee_waerme,energy,389931,MWh,PDF Tab. Abb. 8/9
+2007,ghdi,ee_waerme,energy,553360,MWh,PDF Tab. Abb. 8/9
+2013,ghdi,ee_waerme,energy,2581109,MWh,PDF Tab. Abb. 8/9
+2015,ghdi,ee_waerme,energy,4223513,MWh,PDF Tab. Abb. 8/9
+2017,ghdi,ee_waerme,energy,4441454,MWh,PDF Tab. Abb. 8/9
+2018,ghdi,ee_waerme,energy,4537420,MWh,PDF Tab. Abb. 8/9
+2019,ghdi,ee_waerme,energy,4634603,MWh,PDF Tab. Abb. 8/9
+2020,ghdi,ee_waerme,energy,4732239,MWh,PDF Tab. Abb. 8/9
+2021,ghdi,ee_waerme,energy,4830722,MWh,PDF Tab. Abb. 8/9
+2022,ghdi,ee_waerme,energy,4923345,MWh,PDF Tab. Abb. 8/9
+1990,ghdi,,energy,38467690,MWh,PDF Tab. Abb. 8/9
+2000,ghdi,,energy,39380960,MWh,PDF Tab. Abb. 8/9
+2007,ghdi,,energy,39630230,MWh,PDF Tab. Abb. 8/9
+2013,ghdi,,energy,38326390,MWh,PDF Tab. Abb. 8/9
+2015,ghdi,,energy,40434419,MWh,PDF Tab. Abb. 8/9
+2017,ghdi,,energy,39683767,MWh,PDF Tab. Abb. 8/9
+2018,ghdi,,energy,39611303,MWh,PDF Tab. Abb. 8/9
+2019,ghdi,,energy,37542115,MWh,PDF Tab. Abb. 8/9
+2020,ghdi,,energy,35762718,MWh,PDF Tab. Abb. 8/9
+2021,ghdi,,energy,35029722,MWh,PDF Tab. Abb. 8/9
+2022,ghdi,,energy,33629711,MWh,PDF Tab. Abb. 8/9
+1990,ghdi,,emissions,18490085,t CO2e,PDF Tab. Abb. 8/9
+2000,ghdi,,emissions,16677179,t CO2e,PDF Tab. Abb. 8/9
+2007,ghdi,,emissions,16279769,t CO2e,PDF Tab. Abb. 8/9
+2013,ghdi,,emissions,14705751,t CO2e,PDF Tab. Abb. 8/9
+2015,ghdi,,emissions,14404298,t CO2e,PDF Tab. Abb. 8/9
+2017,ghdi,,emissions,13140856,t CO2e,PDF Tab. Abb. 8/9
+2018,ghdi,,emissions,12936663,t CO2e,PDF Tab. Abb. 8/9
+2019,ghdi,,emissions,11504000,t CO2e,PDF Tab. Abb. 8/9
+2020,ghdi,,emissions,10052866,t CO2e,PDF Tab. Abb. 8/9
+2021,ghdi,,emissions,10354251,t CO2e,PDF Tab. Abb. 8/9
+2022,ghdi,,emissions,10197481,t CO2e,PDF Tab. Abb. 8/9
+1990,haushalte,strom,energy,6266615,MWh,PDF Tab. Abb. 10/11
+2000,haushalte,strom,energy,6531662,MWh,PDF Tab. Abb. 10/11
+2007,haushalte,strom,energy,6458087,MWh,PDF Tab. Abb. 10/11
+2013,haushalte,strom,energy,5863000,MWh,PDF Tab. Abb. 10/11
+2015,haushalte,strom,energy,5044111,MWh,PDF Tab. Abb. 10/11
+2017,haushalte,strom,energy,4766007,MWh,PDF Tab. Abb. 10/11
+2018,haushalte,strom,energy,4712470,MWh,PDF Tab. Abb. 10/11
+2019,haushalte,strom,energy,4444868,MWh,PDF Tab. Abb. 10/11
+2020,haushalte,strom,energy,4567081,MWh,PDF Tab. Abb. 10/11
+2021,haushalte,strom,energy,4674353,MWh,PDF Tab. Abb. 10/11
+2022,haushalte,strom,energy,4464771,MWh,PDF Tab. Abb. 10/11
+1990,haushalte,erdgas,energy,4743251,MWh,PDF Tab. Abb. 10/11
+2000,haushalte,erdgas,energy,5980138,MWh,PDF Tab. Abb. 10/11
+2007,haushalte,erdgas,energy,7715023,MWh,PDF Tab. Abb. 10/11
+2013,haushalte,erdgas,energy,7943235,MWh,PDF Tab. Abb. 10/11
+2015,haushalte,erdgas,energy,7934886,MWh,PDF Tab. Abb. 10/11
+2017,haushalte,erdgas,energy,7758055,MWh,PDF Tab. Abb. 10/11
+2018,haushalte,erdgas,energy,7796846,MWh,PDF Tab. Abb. 10/11
+2019,haushalte,erdgas,energy,7689298,MWh,PDF Tab. Abb. 10/11
+2020,haushalte,erdgas,energy,7660703,MWh,PDF Tab. Abb. 10/11
+2021,haushalte,erdgas,energy,7447612,MWh,PDF Tab. Abb. 10/11
+2022,haushalte,erdgas,energy,6952590,MWh,PDF Tab. Abb. 10/11
+1990,haushalte,fernwaerme,energy,1129346,MWh,PDF Tab. Abb. 10/11
+2000,haushalte,fernwaerme,energy,1370448,MWh,PDF Tab. Abb. 10/11
+2007,haushalte,fernwaerme,energy,1866538,MWh,PDF Tab. Abb. 10/11
+2013,haushalte,fernwaerme,energy,1960986,MWh,PDF Tab. Abb. 10/11
+2015,haushalte,fernwaerme,energy,1977542,MWh,PDF Tab. Abb. 10/11
+2017,haushalte,fernwaerme,energy,1903223,MWh,PDF Tab. Abb. 10/11
+2018,haushalte,fernwaerme,energy,1877260,MWh,PDF Tab. Abb. 10/11
+2019,haushalte,fernwaerme,energy,1827257,MWh,PDF Tab. Abb. 10/11
+2020,haushalte,fernwaerme,energy,1861680,MWh,PDF Tab. Abb. 10/11
+2021,haushalte,fernwaerme,energy,1898243,MWh,PDF Tab. Abb. 10/11
+2022,haushalte,fernwaerme,energy,1921704,MWh,PDF Tab. Abb. 10/11
+1990,haushalte,heizoel,energy,12196931,MWh,PDF Tab. Abb. 10/11
+2000,haushalte,heizoel,energy,12583206,MWh,PDF Tab. Abb. 10/11
+2007,haushalte,heizoel,energy,10452611,MWh,PDF Tab. Abb. 10/11
+2013,haushalte,heizoel,energy,10073094,MWh,PDF Tab. Abb. 10/11
+2015,haushalte,heizoel,energy,9605352,MWh,PDF Tab. Abb. 10/11
+2017,haushalte,heizoel,energy,9227964,MWh,PDF Tab. Abb. 10/11
+2018,haushalte,heizoel,energy,8952434,MWh,PDF Tab. Abb. 10/11
+2019,haushalte,heizoel,energy,9095146,MWh,PDF Tab. Abb. 10/11
+2020,haushalte,heizoel,energy,9105892,MWh,PDF Tab. Abb. 10/11
+2021,haushalte,heizoel,energy,9159430,MWh,PDF Tab. Abb. 10/11
+2022,haushalte,heizoel,energy,9444448,MWh,PDF Tab. Abb. 10/11
+1990,haushalte,kohle,energy,1806953,MWh,PDF Tab. Abb. 10/11
+2000,haushalte,kohle,energy,747517,MWh,PDF Tab. Abb. 10/11
+2007,haushalte,kohle,energy,248872,MWh,PDF Tab. Abb. 10/11
+2013,haushalte,kohle,energy,223403,MWh,PDF Tab. Abb. 10/11
+2015,haushalte,kohle,energy,197754,MWh,PDF Tab. Abb. 10/11
+2017,haushalte,kohle,energy,170802,MWh,PDF Tab. Abb. 10/11
+2018,haushalte,kohle,energy,146280,MWh,PDF Tab. Abb. 10/11
+2019,haushalte,kohle,energy,121867,MWh,PDF Tab. Abb. 10/11
+2020,haushalte,kohle,energy,97458,MWh,PDF Tab. Abb. 10/11
+2021,haushalte,kohle,energy,73052,MWh,PDF Tab. Abb. 10/11
+2022,haushalte,kohle,energy,73114,MWh,PDF Tab. Abb. 10/11
+1990,haushalte,umweltwaerme,energy,0,MWh,PDF Tab. Abb. 10/11
+2000,haushalte,umweltwaerme,energy,0,MWh,PDF Tab. Abb. 10/11
+2007,haushalte,umweltwaerme,energy,0,MWh,PDF Tab. Abb. 10/11
+2013,haushalte,umweltwaerme,energy,586500,MWh,PDF Tab. Abb. 10/11
+2015,haushalte,umweltwaerme,energy,922250,MWh,PDF Tab. Abb. 10/11
+2017,haushalte,umweltwaerme,energy,1260000,MWh,PDF Tab. Abb. 10/11
+2018,haushalte,umweltwaerme,energy,1382000,MWh,PDF Tab. Abb. 10/11
+2019,haushalte,umweltwaerme,energy,1457491,MWh,PDF Tab. Abb. 10/11
+2020,haushalte,umweltwaerme,energy,1392732,MWh,PDF Tab. Abb. 10/11
+2021,haushalte,umweltwaerme,energy,1461977,MWh,PDF Tab. Abb. 10/11
+2022,haushalte,umweltwaerme,energy,1579807,MWh,PDF Tab. Abb. 10/11
+1990,haushalte,ee_waerme,energy,1355215,MWh,PDF Tab. Abb. 10/11
+2000,haushalte,ee_waerme,energy,2990069,MWh,PDF Tab. Abb. 10/11
+2007,haushalte,ee_waerme,energy,3608640,MWh,PDF Tab. Abb. 10/11
+2013,haushalte,ee_waerme,energy,3723392,MWh,PDF Tab. Abb. 10/11
+2015,haushalte,ee_waerme,energy,3831487,MWh,PDF Tab. Abb. 10/11
+2017,haushalte,ee_waerme,energy,3855246,MWh,PDF Tab. Abb. 10/11
+2018,haushalte,ee_waerme,energy,3925180,MWh,PDF Tab. Abb. 10/11
+2019,haushalte,ee_waerme,energy,3997249,MWh,PDF Tab. Abb. 10/11
+2020,haushalte,ee_waerme,energy,4068865,MWh,PDF Tab. Abb. 10/11
+2021,haushalte,ee_waerme,energy,4139634,MWh,PDF Tab. Abb. 10/11
+2022,haushalte,ee_waerme,energy,4216263,MWh,PDF Tab. Abb. 10/11
+1990,haushalte,,energy,27498310,MWh,PDF Tab. Abb. 10/11
+2000,haushalte,,energy,30203040,MWh,PDF Tab. Abb. 10/11
+2007,haushalte,,energy,30349770,MWh,PDF Tab. Abb. 10/11
+2013,haushalte,,energy,30373610,MWh,PDF Tab. Abb. 10/11
+2015,haushalte,,energy,29513381,MWh,PDF Tab. Abb. 10/11
+2017,haushalte,,energy,28941297,MWh,PDF Tab. Abb. 10/11
+2018,haushalte,,energy,28792469,MWh,PDF Tab. Abb. 10/11
+2019,haushalte,,energy,28633178,MWh,PDF Tab. Abb. 10/11
+2020,haushalte,,energy,28754410,MWh,PDF Tab. Abb. 10/11
+2021,haushalte,,energy,28854303,MWh,PDF Tab. Abb. 10/11
+2022,haushalte,,energy,28652697,MWh,PDF Tab. Abb. 10/11
+1990,haushalte,,emissions,11726944,t CO2e,PDF Tab. Abb. 10/11
+2000,haushalte,,emissions,10885525,t CO2e,PDF Tab. Abb. 10/11
+2007,haushalte,,emissions,10059237,t CO2e,PDF Tab. Abb. 10/11
+2013,haushalte,,emissions,9510971,t CO2e,PDF Tab. Abb. 10/11
+2015,haushalte,,emissions,8697305,t CO2e,PDF Tab. Abb. 10/11
+2017,haushalte,,emissions,8050553,t CO2e,PDF Tab. Abb. 10/11
+2018,haushalte,,emissions,7886981,t CO2e,PDF Tab. Abb. 10/11
+2019,haushalte,,emissions,7461564,t CO2e,PDF Tab. Abb. 10/11
+2020,haushalte,,emissions,7218357,t CO2e,PDF Tab. Abb. 10/11
+2021,haushalte,,emissions,7404494,t CO2e,PDF Tab. Abb. 10/11
+2022,haushalte,,emissions,7396533,t CO2e,PDF Tab. Abb. 10/11
+1990,verkehr,treibstoff_fossil,energy,30826729,MWh,PDF Tab. Abb. 12
+2000,verkehr,treibstoff_fossil,energy,35107224,MWh,PDF Tab. Abb. 12
+2007,verkehr,treibstoff_fossil,energy,32036605,MWh,PDF Tab. Abb. 12
+2013,verkehr,treibstoff_fossil,energy,31413768,MWh,PDF Tab. Abb. 12
+2015,verkehr,treibstoff_fossil,energy,31971965,MWh,PDF Tab. Abb. 12
+2017,verkehr,treibstoff_fossil,energy,33032859,MWh,PDF Tab. Abb. 12
+2018,verkehr,treibstoff_fossil,energy,32196760,MWh,PDF Tab. Abb. 12
+2019,verkehr,treibstoff_fossil,energy,32148287,MWh,PDF Tab. Abb. 12
+2020,verkehr,treibstoff_fossil,energy,28243542,MWh,PDF Tab. Abb. 12
+2021,verkehr,treibstoff_fossil,energy,28353390,MWh,PDF Tab. Abb. 12
+2022,verkehr,treibstoff_fossil,energy,29066363,MWh,PDF Tab. Abb. 12
+1990,verkehr,treibstoff_biogen,energy,0,MWh,PDF Tab. Abb. 12
+2000,verkehr,treibstoff_biogen,energy,1417102,MWh,PDF Tab. Abb. 12
+2007,verkehr,treibstoff_biogen,energy,1953529,MWh,PDF Tab. Abb. 12
+2013,verkehr,treibstoff_biogen,energy,1890476,MWh,PDF Tab. Abb. 12
+2015,verkehr,treibstoff_biogen,energy,1913485,MWh,PDF Tab. Abb. 12
+2017,verkehr,treibstoff_biogen,energy,1974603,MWh,PDF Tab. Abb. 12
+2018,verkehr,treibstoff_biogen,energy,1918229,MWh,PDF Tab. Abb. 12
+2019,verkehr,treibstoff_biogen,energy,1924704,MWh,PDF Tab. Abb. 12
+2020,verkehr,treibstoff_biogen,energy,1754953,MWh,PDF Tab. Abb. 12
+2021,verkehr,treibstoff_biogen,energy,1764320,MWh,PDF Tab. Abb. 12
+2022,verkehr,treibstoff_biogen,energy,1794313,MWh,PDF Tab. Abb. 12
+1990,verkehr,strom,energy,849314,MWh,PDF Tab. Abb. 12
+2000,verkehr,strom,energy,964325,MWh,PDF Tab. Abb. 12
+2007,verkehr,strom,energy,844905,MWh,PDF Tab. Abb. 12
+2013,verkehr,strom,energy,768855,MWh,PDF Tab. Abb. 12
+2015,verkehr,strom,energy,752515,MWh,PDF Tab. Abb. 12
+2017,verkehr,strom,energy,760185,MWh,PDF Tab. Abb. 12
+2018,verkehr,strom,energy,776281,MWh,PDF Tab. Abb. 12
+2019,verkehr,strom,energy,751617,MWh,PDF Tab. Abb. 12
+2020,verkehr,strom,energy,731420,MWh,PDF Tab. Abb. 12
+2021,verkehr,strom,energy,739479,MWh,PDF Tab. Abb. 12
+2022,verkehr,strom,energy,702505,MWh,PDF Tab. Abb. 12
+1990,verkehr,,energy,31676043,MWh,PDF Tab. Abb. 12
+2000,verkehr,,energy,37488651,MWh,PDF Tab. Abb. 12
+2007,verkehr,,energy,34835039,MWh,PDF Tab. Abb. 12
+2013,verkehr,,energy,34073099,MWh,PDF Tab. Abb. 12
+2015,verkehr,,energy,34637965,MWh,PDF Tab. Abb. 12
+2017,verkehr,,energy,35767647,MWh,PDF Tab. Abb. 12
+2018,verkehr,,energy,34891270,MWh,PDF Tab. Abb. 12
+2019,verkehr,,energy,34824609,MWh,PDF Tab. Abb. 12
+2020,verkehr,,energy,30729915,MWh,PDF Tab. Abb. 12
+2021,verkehr,,energy,30857189,MWh,PDF Tab. Abb. 12
+2022,verkehr,,energy,31563181,MWh,PDF Tab. Abb. 12
+1990,verkehr,,emissions,10697635,t CO2e,PDF Tab. Abb. 12
+2000,verkehr,,emissions,12235905,t CO2e,PDF Tab. Abb. 12
+2007,verkehr,,emissions,11195112,t CO2e,PDF Tab. Abb. 12
+2013,verkehr,,emissions,10824553,t CO2e,PDF Tab. Abb. 12
+2015,verkehr,,emissions,11116583,t CO2e,PDF Tab. Abb. 12
+2017,verkehr,,emissions,11396769,t CO2e,PDF Tab. Abb. 12
+2018,verkehr,,emissions,11092536,t CO2e,PDF Tab. Abb. 12
+2019,verkehr,,emissions,10991844,t CO2e,PDF Tab. Abb. 12
+2020,verkehr,,emissions,9670611,t CO2e,PDF Tab. Abb. 12
+2021,verkehr,,emissions,9735736,t CO2e,PDF Tab. Abb. 12
+2022,verkehr,,emissions,9965201,t CO2e,PDF Tab. Abb. 12
+1990,gesamt,strom,energy,19739314,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,strom,energy,21294325,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,strom,energy,21854905,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,strom,energy,20686355,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,strom,energy,20220915,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,strom,energy,19799485,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,strom,energy,19726581,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,strom,energy,19432459,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,strom,energy,18716881,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,strom,energy,19130446,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,strom,energy,18693985,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,erdgas,energy,18560000,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,erdgas,energy,21750000,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,erdgas,energy,22890000,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,erdgas,energy,21778000,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,erdgas,energy,22910000,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,erdgas,energy,21550154,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,erdgas,energy,21289612,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,erdgas,energy,19508694,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,erdgas,energy,18855331,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,erdgas,energy,17894088,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,erdgas,energy,15874578,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,fernwaerme,energy,2188000,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,fernwaerme,energy,2984000,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,fernwaerme,energy,3148000,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,fernwaerme,energy,3260000,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,fernwaerme,energy,3451400,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,fernwaerme,energy,3592510,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,fernwaerme,energy,3520660,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,fernwaerme,energy,3474207,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,fernwaerme,energy,3497166,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,fernwaerme,energy,3568607,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,fernwaerme,energy,3566304,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,heizoel,energy,20920000,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,heizoel,energy,20350000,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,heizoel,energy,18240000,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,heizoel,energy,16420000,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,heizoel,energy,14645000,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,heizoel,energy,14390000,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,heizoel,energy,14280000,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,heizoel,energy,13880000,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,heizoel,energy,13480000,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,heizoel,energy,13080000,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,heizoel,energy,13566000,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,kohle,energy,3710000,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,kohle,energy,790000,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,kohle,energy,530000,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,kohle,energy,330000,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,kohle,energy,333000,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,kohle,energy,316400,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,kohle,energy,300600,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,kohle,energy,275000,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,kohle,energy,250000,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,kohle,energy,250000,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,kohle,energy,275000,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,umweltwaerme,energy,0,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,umweltwaerme,energy,0,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,umweltwaerme,energy,0,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,umweltwaerme,energy,690000,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,umweltwaerme,energy,1085000,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,umweltwaerme,energy,1440000,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,umweltwaerme,energy,1600000,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,umweltwaerme,energy,1724698,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,umweltwaerme,energy,1648066,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,umweltwaerme,energy,1730006,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,umweltwaerme,energy,1869438,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,ee_waerme,energy,1698000,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,ee_waerme,energy,3380000,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,ee_waerme,energy,4162000,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,ee_waerme,energy,6304500,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,ee_waerme,energy,8055000,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,ee_waerme,energy,8296700,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,ee_waerme,energy,8462600,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,ee_waerme,energy,8631852,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,ee_waerme,energy,8801104,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,ee_waerme,energy,8970356,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,ee_waerme,energy,9139608,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,treibstoff_fossil,energy,30826729,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,treibstoff_fossil,energy,35107224,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,treibstoff_fossil,energy,32036605,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,treibstoff_fossil,energy,31413768,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,treibstoff_fossil,energy,31971965,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,treibstoff_fossil,energy,33032859,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,treibstoff_fossil,energy,32196760,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,treibstoff_fossil,energy,32148287,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,treibstoff_fossil,energy,28243542,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,treibstoff_fossil,energy,28353390,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,treibstoff_fossil,energy,29066363,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,treibstoff_biogen,energy,0,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,treibstoff_biogen,energy,1417102,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,treibstoff_biogen,energy,1953529,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,treibstoff_biogen,energy,1890476,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,treibstoff_biogen,energy,1913485,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,treibstoff_biogen,energy,1974603,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,treibstoff_biogen,energy,1918229,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,treibstoff_biogen,energy,1924704,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,treibstoff_biogen,energy,1754953,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,treibstoff_biogen,energy,1764320,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,treibstoff_biogen,energy,1794313,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,,energy,97642043,MWh,PDF Tab. Abb. 2/3
+2000,gesamt,,energy,107072651,MWh,PDF Tab. Abb. 2/3
+2007,gesamt,,energy,104815039,MWh,PDF Tab. Abb. 2/3
+2013,gesamt,,energy,102773099,MWh,PDF Tab. Abb. 2/3
+2015,gesamt,,energy,104585765,MWh,PDF Tab. Abb. 2/3
+2017,gesamt,,energy,104392711,MWh,PDF Tab. Abb. 2/3
+2018,gesamt,,energy,103295042,MWh,PDF Tab. Abb. 2/3
+2019,gesamt,,energy,100999901,MWh,PDF Tab. Abb. 2/3
+2020,gesamt,,energy,95247043,MWh,PDF Tab. Abb. 2/3
+2021,gesamt,,energy,94741214,MWh,PDF Tab. Abb. 2/3
+2022,gesamt,,energy,93845589,MWh,PDF Tab. Abb. 2/3
+1990,gesamt,,emissions,40914664,t CO2e,PDF Tab. Abb. 2/3
+2000,gesamt,,emissions,39798608,t CO2e,PDF Tab. Abb. 2/3
+2007,gesamt,,emissions,37534118,t CO2e,PDF Tab. Abb. 2/3
+2013,gesamt,,emissions,35041274,t CO2e,PDF Tab. Abb. 2/3
+2015,gesamt,,emissions,34218187,t CO2e,PDF Tab. Abb. 2/3
+2017,gesamt,,emissions,32588178,t CO2e,PDF Tab. Abb. 2/3
+2018,gesamt,,emissions,31916180,t CO2e,PDF Tab. Abb. 2/3
+2019,gesamt,,emissions,29957408,t CO2e,PDF Tab. Abb. 2/3
+2020,gesamt,,emissions,26941834,t CO2e,PDF Tab. Abb. 2/3
+2021,gesamt,,emissions,27494481,t CO2e,PDF Tab. Abb. 2/3
+2022,gesamt,,emissions,27559215,t CO2e,PDF Tab. Abb. 2/3
+1990,gesamt,,energy_per_capita,29.3,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2000,gesamt,,energy_per_capita,30.6,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2007,gesamt,,energy_per_capita,29.9,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2013,gesamt,,energy_per_capita,29.6,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2015,gesamt,,energy_per_capita,29.8,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2017,gesamt,,energy_per_capita,29.4,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2018,gesamt,,energy_per_capita,29,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2019,gesamt,,energy_per_capita,28.3,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2020,gesamt,,energy_per_capita,26.8,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2021,gesamt,,energy_per_capita,26.6,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+2022,gesamt,,energy_per_capita,26,MWh/EW,PDF Tab. Abb. 4/5 (gerundet)
+1990,gesamt,,emissions_per_capita,12.3,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2000,gesamt,,emissions_per_capita,11.4,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2007,gesamt,,emissions_per_capita,10.7,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2013,gesamt,,emissions_per_capita,10.1,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2015,gesamt,,emissions_per_capita,9.7,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2017,gesamt,,emissions_per_capita,9.2,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2018,gesamt,,emissions_per_capita,9,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2019,gesamt,,emissions_per_capita,8.4,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2020,gesamt,,emissions_per_capita,7.6,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2021,gesamt,,emissions_per_capita,7.7,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
+2022,gesamt,,emissions_per_capita,7.6,t CO2e/EW,PDF Tab. Abb. 4/5 (gerundet)
